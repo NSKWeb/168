@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fertilizer Calculator - Contact Us</title>
+    <meta name="description" content="Get in touch with us. We welcome your questions, feedback, and suggestions.">
+    <link href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="bg-gray-50 text-gray-800">
+    <div id="navbar-container"></div>
+
+    <header class="bg-gray-200 py-12 text-center">
+        <h1 class="text-4xl font-bold text-gray-700">Contact Us</h1>
+    </header>
+
+    <main class="container mx-auto p-6 md:p-8">
+        <section id="contact-form" class="bg-white p-8 rounded-lg shadow-md max-w-lg mx-auto">
+            <h2 class="text-2xl font-bold mb-4">Send us a Message</h2>
+            <p class="mb-6">For questions, feedback, or support, please fill out the form below or email us at <a href="mailto:info@fertilizercalculator.com" class="text-blue-600 hover:underline">info@fertilizercalculator.com</a>. Since this is a static site, this form is for demonstration purposes only.</p>
+            <form>
+                <div class="mb-4">
+                    <label for="name" class="block text-gray-700 font-bold mb-2">Name</label>
+                    <input type="text" id="name" name="name" class="w-full p-2 border border-gray-300 rounded" required>
+                </div>
+                <div class="mb-4">
+                    <label for="email" class="block text-gray-700 font-bold mb-2">Email</label>
+                    <input type="email" id="email" name="email" class="w-full p-2 border border-gray-300 rounded" required>
+                </div>
+                <div class="mb-4">
+                    <label for="message" class="block text-gray-700 font-bold mb-2">Message</label>
+                    <textarea id="message" name="message" rows="4" class="w-full p-2 border border-gray-300 rounded" required></textarea>
+                </div>
+                <button type="submit" class="w-full bg-blue-500 text-white p-3 rounded-lg hover:bg-blue-600 transition duration-300">Submit</button>
+            </form>
+        </section>
+    </main>
+
+    <div id="footer-container"></div>
+
+    <script src="js/main.js"></script>
+</body>
+</html>

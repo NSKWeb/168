@@ -1,0 +1,53 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Fertilizer Calculator - Calculator</title>
+    <link href="https://cdn.jsdelivr.net/npm/tailwindcss@2.2.19/dist/tailwind.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="bg-gray-100">
+    <div id="navbar-container"></div>
+
+    <main class="container mx-auto p-8">
+        <section id="calculator">
+            <h2 class="text-3xl font-bold mb-4">Fertilizer Calculator</h2>
+            <form id="fertilizer-form" class="bg-white p-6 rounded-lg shadow-md">
+                <div class="mb-4">
+                    <label for="crop-type" class="block text-gray-700 font-bold mb-2">Crop Type:</label>
+                    <select id="crop-type" name="crop-type" class="w-full p-2 border border-gray-300 rounded">
+                        <!-- Options will be populated from crops.json -->
+                    </select>
+                </div>
+                <div class="mb-4">
+                    <label for="soil-n" class="block text-gray-700 font-bold mb-2">Soil Nitrogen (N) (ppm):</label>
+                    <input type="number" id="soil-n" name="soil-n" class="w-full p-2 border border-gray-300 rounded" required>
+                </div>
+                <div class="mb-4">
+                    <label for="soil-p" class="block text-gray-700 font-bold mb-2">Soil Phosphorus (P) (ppm):</label>
+                    <input type="number" id="soil-p" name="soil-p" class="w-full p-2 border border-gray-300 rounded" required>
+                </div>
+                <div class="mb-4">
+                    <label for="soil-k" class="block text-gray-700 font-bold mb-2">Soil Potassium (K) (ppm):</label>
+                    <input type="number" id="soil-k" name="soil-k" class="w-full p-2 border border-gray-300 rounded" required>
+                </div>
+                <div class="mb-4">
+                    <label for="area" class="block text-gray-700 font-bold mb-2">Area (sq. meters):</label>
+                    <input type="number" id="area" name="area" class="w-full p-2 border border-gray-300 rounded" required>
+                </div>
+                <button type="submit" class="w-full bg-blue-500 text-white p-2 rounded hover:bg-blue-600">Calculate</button>
+            </form>
+            <div id="result" class="mt-6 bg-white p-6 rounded-lg shadow-md hidden">
+                <h3 class="text-2xl font-bold mb-4">Recommendations</h3>
+                <div id="recommendations"></div>
+            </div>
+        </section>
+    </main>
+
+    <div id="footer-container"></div>
+
+    <script src="js/main.js"></script>
+    <script src="js/calculator.js"></script>
+</body>
+</html>
