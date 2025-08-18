@@ -1,0 +1,29 @@
+{
+    "crops": [
+        {
+            "id": "wheat",
+            "name": "Wheat",
+            "npk": { "n": 120, "p": 60, "k": 40 }
+        },
+        {
+            "id": "rice",
+            "name": "Rice",
+            "npk": { "n": 100, "p": 50, "k": 50 }
+        },
+        {
+            "id": "corn",
+            "name": "Corn",
+            "npk": { "n": 150, "p": 75, "k": 75 }
+        },
+        {
+            "id": "potato",
+            "name": "Potato",
+            "npk": { "n": 140, "p": 70, "k": 90 }
+        },
+        {
+            "id": "tomato",
+            "name": "Tomato",
+            "npk": { "n": 100, "p": 80, "k": 120 }
+        }
+    ]
+}
